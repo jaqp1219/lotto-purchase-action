@@ -1,0 +1,10 @@
+name: Scheduled Job
+
+jobs:
+  scheduled:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check time
+        run: |
+          date
+          TZ=Asia/Seoul date
