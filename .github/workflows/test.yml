@@ -1,5 +1,9 @@
 name: Scheduled Job
 
+on:
+  schedule:
+    - cron: '0 1 * * 5'
+    
 jobs:
   scheduled:
     runs-on: ubuntu-latest
